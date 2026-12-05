@@ -1,14 +1,15 @@
 # 👋 Hi, I'm Morshadul Alam
 
-🎓 MSc Data Science student at **Universidade NOVA de Lisboa** (graduating June 2026),  
-specialising in machine learning, predictive modelling, big data, data engineering, AI and LLMs.
+🎓 MSc Data-Driven Marketing (specialisation in Data Science for Marketing) at **NOVA IMS, Universidade NOVA de Lisboa** (thesis defence February 2027).  
+Most of my time goes into hands-on data science and AI engineering: machine learning, data engineering, LLMs, RAG and agentic AI.  
+📄 A publication based on my master's thesis is in preparation.
 
 🔭 I build end-to-end ML projects — from raw data to deployed web applications.  
 My projects include a **live wildfire risk predictor** (Ridge Regression, deployed on Render)  
 and a **student performance prediction system** achieving R² > 0.85 with automated  
 model selection across 9 algorithms including XGBoost, CatBoost, and Random Forest.
 
-💼 I also bring 6+ years of professional experience in web development and analytics —  
+💼 I also bring 10 years of professional experience in SEO, web development and analytics (since 2016) —  
 which means I understand how to build things that work in production, not just in notebooks.
 
 🌍 Based in **Lisbon, Portugal**
@@ -54,4 +55,4 @@ using NLTK and Gensim.
 ![](https://nirzak-streak-stats.vercel.app/?user=Hiremorshadul&theme=dark&hide_border=false)
 ---
 
-*Currently open to Data Science, ML Engineering, and Technology Graduate roles.*
+*Currently open to **AI Engineer, Machine Learning Engineer, Data Engineer and GenAI / Agentic AI** roles in Europe (relocation) or remote.
